@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Animated Login Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #0b1c2d;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            color: #7CFF4E;
+        }
+
+        .container {
+            height: calc(100vh - 80px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            width: 80%;
+            max-width: 900px;
+            height: 400px;
+            background: #9b8cff;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            padding: 30px;
+        }
+
+        .left {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .left img {
+            width: 180px;
+            animation: move 2s infinite alternate;
+        }
+
+        .right {
+            flex: 1;
+        }
+
+        .right h2 {
+            margin-bottom: 20px;
+        }
+
+        .right input {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: none;
+            border-radius: 6px;
+        }
+
+        .right button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background: #6a5cff;
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        @keyframes move {
+            from { transform: translateX(0); }
+            to { transform: translateX(20px); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Animated Login Form</h1>
+
+    <div class="container">
+        <div class="card">
+
+            <div class="left">
+                <img src="https://i.imgur.com/7yUvePI.png" alt="character">
+            </div>
+
+            <div class="right">
+                <h2>Register now</h2>
+
+                <input type="text" placeholder="What's your name?">
+                <input type="email" placeholder="Enter your email address">
+
+                <button>Next</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
